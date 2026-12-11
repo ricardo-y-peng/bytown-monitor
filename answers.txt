@@ -1,0 +1,2 @@
+In lab we can detect the intensive faile quickly, but in production we need multiple check attempts to reduce alarm noise.
+Q2: the nginx container. the two services all depend on this container, so when the container is down the two services are also down. it shows that a single failure can trigger multiple alarts.
